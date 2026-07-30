@@ -1,0 +1,14 @@
+# Core report engine
+openpyxl>=3.1
+
+# Transcription (OpenAI Whisper API) and OpenAI analysis fallback
+openai>=1.30
+
+# Analysis with Claude (preferred provider). Optional if you only use OpenAI.
+anthropic>=0.40
+
+# Upload UI
+streamlit>=1.30
+
+# Tests
+pytest>=7.0

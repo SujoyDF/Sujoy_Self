@@ -1,0 +1,12 @@
+[00:00-00:08] Agent: Good afternoon! Am I speaking with Mr. Rao? This is Priya from DreamFolks, thanks for taking my call.
+[00:08-00:14] Customer: Yes, this is Rao. I've got about five minutes, so go ahead.
+[00:14-00:30] Agent: Perfect, I'll be quick. I'm calling about our airport lounge membership. For frequent flyers it gives unlimited lounge access across 1200 airports. Our annual plan is 9,999 rupees.
+[00:30-00:40] Customer: Nine thousand nine hundred? That's more than I expected. I only travel a handful of times a year.
+[00:40-00:52] Agent: I understand. It really pays off if you travel often. Most of our members save a lot on food and Wi-Fi at the airport.
+[00:52-01:05] Customer: But if I only fly four or five times, is it really worth ten thousand rupees? That feels steep for me.
+[01:05-01:16] Agent: It's a great product though, and the lounges are very premium. You'd love the experience once you try it.
+[01:16-01:28] Customer: Maybe. Do you have anything cheaper, like a pay-per-visit option? I don't want to commit to a full year right now.
+[01:28-01:38] Agent: We mainly push the annual plan. I'd really recommend just going for it, you won't regret it.
+[01:38-01:48] Customer: Hmm. Let me think about it. Can you send me some details on email and I'll get back to you?
+[01:48-01:56] Agent: Sure, I'll send that across. Thanks for your time, Mr. Rao. Have a good day.
+[01:56-02:00] Customer: Thanks, bye.
